@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "My Plugin Repository",
+  "description": "Example plugin repository from the Valenced plugin template.",
+  "plugins": {
+    "com.cj-alape.aetheris-fonts": {
+      "name": "Aetheris Fonts",
+      "description": "Font pack ported from the Aetheris theme (gg-sans & noto-sans).",
+      "author": "Carlos (original theme by AsterionVT <@183251375193456641>)",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced-aetheris_port-font/pool/com.cj-alape.aetheris-fonts@1.0.0.zip",
+          "sha256": "3986e9daaa1c3cfcfd1f5dab7bfca14d8f815fda019b5477c2179ee60924436e",
+          "size": 1453126,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
+    }
+  }
+}
