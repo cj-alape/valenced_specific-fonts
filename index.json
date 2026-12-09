@@ -88,6 +88,30 @@
           }
         }
       }
+    },
+    "com.cj-alape.jetbrains-mono-space-fonts": {
+      "name": "JetBrains Mono-(Space)",
+      "description": "JetBrains Mono applied only to monospace text (https://github.com/jetbrains/jetbrainsmono)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-space-fonts@1.0.0.zip",
+          "sha256": "83e79fc83b7a26721102bcffeedb5023ec0766905338fbfdd58625260f647a4a",
+          "size": 795731,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
     }
   }
 }
