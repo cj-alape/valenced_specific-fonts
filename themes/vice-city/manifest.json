@@ -1,14 +1,20 @@
 {
     "format": 1,
-    "id": "com.cj-alape.aurora-gradient-theme",
-    "name": "Aurora Gradient",
-    "description": "Indigo, purple, pink and orange gradient background at 135deg",
+    "id": "com.cj-alape.viceCity-theme",
+    "name": "Vice City",
+    "description": "Vice City discord theme ported to Valenced",
     "author": "Carlos",
     "version": "1.0.1",
     "dependencies": {
-        "valenced.api": { "version": ">=1 <2" },
-        "discord": { "version": "*" },
-        "valenced.api.themes": { "version": ">=1.0.1 <2" }
+        "valenced.api": {
+            "version": ">=1 <2"
+        },
+        "discord": {
+            "version": "*"
+        },
+        "valenced.api.themes": {
+            "version": ">=1.0.1 <2"
+        }
     },
     "dist": {
         "script": "index.js"

@@ -11,7 +11,7 @@ export default plugin({
         themes.registerGroup('viceCity', { name: 'Vice City' })
 
         themes.registerTheme('viceCity', 'viceCity', {
-            name: 'Aurora',
+            name: 'Vice City',
             // Overrides selected semantic surface/overlay tokens while keeping Discord's defaults for the rest.
             getColors: () => ({
                 semantic: {
