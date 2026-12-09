@@ -41,6 +41,32 @@
         }
       }
     },
+    "com.cj-alape.aurora-gradient-theme": {
+      "name": "Aurora Gradient",
+      "description": "Indigo, purple, pink and orange gradient background at 135deg",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.aurora-gradient-theme@1.0.1.zip",
+          "sha256": "26675d2b4a72f2f8b829fb0735405b93e567410bfe2246705d6a8c91caedc9de",
+          "size": 689702,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        }
+      }
+    },
     "com.cj-alape.glacial-indifference-fonts": {
       "name": "Glacial Indifference",
       "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
