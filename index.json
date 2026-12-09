@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "name": "Aetheris theme font port",
+  "name": "Specific Fonts",
   "description": "Just a very specific font theme",
   "plugins": {
     "com.cj-alape.aetheris-fonts": {
@@ -12,7 +12,7 @@
       },
       "versions": {
         "1.0.0": {
-          "url": "https://cj-alape.github.io/valenced-aetheris_port-font/pool/com.cj-alape.aetheris-fonts@1.0.0.zip",
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.aetheris-fonts@1.0.0.zip",
           "sha256": "3986e9daaa1c3cfcfd1f5dab7bfca14d8f815fda019b5477c2179ee60924436e",
           "size": 1453126,
           "dependencies": {
@@ -26,9 +26,33 @@
           }
         },
         "1.0.1": {
-          "url": "https://cj-alape.github.io/valenced-aetheris_port-font/pool/com.cj-alape.aetheris-fonts@1.0.1.zip",
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.aetheris-fonts@1.0.1.zip",
           "sha256": "295c9b645d82d0f1d765737c121b6f41692daed9a801688e98e19647fda82e28",
           "size": 1453125,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
+    },
+    "com.cj-alape.glacial-indifference-fonts": {
+      "name": "Glacial Indifference",
+      "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.glacial-indifference-fonts@1.0.1.zip",
+          "sha256": "5e304cbef2e38d0fd59d59d0b9f84245625afd498102ba4b19f2dc3bd9fd68cb",
+          "size": 56408,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
