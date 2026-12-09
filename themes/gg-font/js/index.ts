@@ -20,9 +20,10 @@ const medium = (weight: number) => [
 
 export default plugin({
     preInit({ themes }) {
-        themes.registerGroup('aetheris', { name: 'Aetheris' })
 
-        themes.registerFontPack('aetheris', 'aetheris-fonts', {
+        themes.registerGroup('specific-fonts', { name: 'Specific Fonts' })
+
+        themes.registerFontPack('specific-fonts', 'aetheris', {
             name: 'Aetheris',
             families: {
                 'ABCGintoNord-ExtraBold': bold(800),
