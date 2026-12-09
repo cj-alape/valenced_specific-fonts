@@ -1,0 +1,20 @@
+{
+    "format": 1,
+    "id": "com.cj-alape.monocraft-fonts",
+    "name": "Monocraft",
+    "description": "Font pack based off Monocraft font (https://github.com/IdreesInc/Monocraft)",
+    "author": "Carlos",
+    "version": "1.0.0",
+    "dependencies": {
+        "valenced.api": {
+            "version": ">=1 <2"
+        },
+        "discord": {
+            "version": "*"
+        },
+        "valenced.api.themes": {}
+    },
+    "dist": {
+        "script": "index.js"
+    }
+}
