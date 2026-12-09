@@ -5,6 +5,11 @@ set -euo pipefail
 # shellcheck source=.github/scripts/lib.sh
 . "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
-bun run plan-releases --pool "$POOL_CHECKOUT/pool" --out "$PLAN"
+dirs=(--plugins-dir themes)
+if [ -d plugins ]; then
+	dirs=(--plugins-dir plugins "${dirs[@]}")
+fi
+
+bun x valenced-plugin plan-releases "${dirs[@]}" --pool "$POOL_CHECKOUT/pool" --out "$PLAN"
 
 echo "count=$(jq 'length' "$PLAN")" >> "$GITHUB_OUTPUT"
