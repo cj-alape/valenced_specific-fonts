@@ -64,6 +64,30 @@
           }
         }
       }
+    },
+    "com.cj-alape.jetbrains-mono-fonts": {
+      "name": "Jetbrains Mono",
+      "description": "Font pack based off Jetbrains Mono font (https://github.com/jetbrains/jetbrainsmono)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-fonts@1.0.0.zip",
+          "sha256": "7f8f771d530e770426451de33322ab4bb8ff3052c2f6d0b49caeadebdf60e5b9",
+          "size": 3762878,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
     }
   }
 }
