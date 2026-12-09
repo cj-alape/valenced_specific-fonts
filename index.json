@@ -112,6 +112,30 @@
           }
         }
       }
+    },
+    "com.cj-alape.monocraft-fonts": {
+      "name": "Monocraft",
+      "description": "Font pack based off Monocraft font (https://github.com/IdreesInc/Monocraft)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.monocraft-fonts@1.0.0.zip",
+          "sha256": "7089efe41572a24043c3598317346c92bcfd3460803e9d718e1a437677ee605c",
+          "size": 1247439,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
     }
   }
 }
