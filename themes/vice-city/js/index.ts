@@ -1,9 +1,8 @@
 /// <reference types="@valenced/themes-api" />
 
 const viceCity = {
-    LEGACY_ANDROID_BLUR_OVERLAY_DEFAULT: '#f89a03',
-    BACKGROUND_BASE_LOWER: '#f89a03',
-    BACKGROUND_SURFACE_HIGH: '#af01f3',
+    BACKGROUND_BASE_LOWER: '#1d0b1b',
+    BACKGROUND_SURFACE_HIGH: '#3b1636b3',
 }
 
 export default plugin({
@@ -11,7 +10,7 @@ export default plugin({
         themes.registerGroup('viceCity', { name: 'Vice City' })
 
         themes.registerTheme('viceCity', 'viceCity', {
-            name: 'Vice City',
+            name: 'Pick the colors of Vice City',
             // Overrides selected semantic surface/overlay tokens while keeping Discord's defaults for the rest.
             getColors: () => ({
                 semantic: {
