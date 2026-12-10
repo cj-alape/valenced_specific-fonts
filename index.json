@@ -41,6 +41,30 @@
         }
       }
     },
+    "com.cj-alape.alegreya-fonts": {
+      "name": "Alegreya Sans",
+      "description": "Font pack based on Alegreya Sans font (hhttps://github.com/huertatipografica/Alegreya-Sans)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.alegreya-fonts@1.0.0.zip",
+          "sha256": "2968cc39c4c580fe4d91d9bcd3ddee1e3f15e4292802107bc8d79903bd496d9d",
+          "size": 1816215,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
+    },
     "com.cj-alape.glacial-indifference-fonts": {
       "name": "Glacial Indifference",
       "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
