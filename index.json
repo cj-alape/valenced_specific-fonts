@@ -46,7 +46,7 @@
       "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.2"
+        "latest": "1.0.3"
       },
       "versions": {
         "1.0.1": {
@@ -67,6 +67,20 @@
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.glacial-indifference-fonts@1.0.2.zip",
           "sha256": "13ce64bc1fdb9a62235def7245cbcd92b6e489704d5bb9b661c9994f03b86d50",
           "size": 56306,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        },
+        "1.0.3": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.glacial-indifference-fonts@1.0.3.zip",
+          "sha256": "c50aab515b6c0522990fa07e3e5b70fb8d143bea82a661ab09f998f5a83c8055",
+          "size": 56256,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
