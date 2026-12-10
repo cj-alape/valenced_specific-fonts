@@ -164,17 +164,33 @@
       }
     },
     "com.cj-alape.viceCity-theme": {
-      "name": "Vice City",
+      "name": "Vice City Theme (Beta)",
       "description": "Vice City discord theme ported to Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.1": {
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.viceCity-theme@1.0.1.zip",
           "sha256": "7320ef3ad57131dabba7fe7730abc66dbd63214849a18e16c68092b35596416c",
           "size": 689668,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.viceCity-theme@1.0.2.zip",
+          "sha256": "f6d595c1ed8fe96ddf7fbd7cad8b21f6845e83d179908df207d1bb38f81bceed",
+          "size": 689663,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
