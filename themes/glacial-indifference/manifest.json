@@ -4,7 +4,7 @@
     "name": "Glacial Indifference",
     "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
     "author": "Carlos",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
