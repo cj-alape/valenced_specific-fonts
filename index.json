@@ -65,6 +65,32 @@
         }
       }
     },
+    "com.cj-alape.ccp-theme": {
+      "name": "Chinese communist party Theme",
+      "description": "+100.000 social credits",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.4"
+      },
+      "versions": {
+        "1.0.4": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.ccp-theme@1.0.4.zip",
+          "sha256": "6d6b861ac40a1eb29e5198bc416254c12f11fdcbd94e7c68d11da9cf9bfc08f1",
+          "size": 93083,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        }
+      }
+    },
     "com.cj-alape.clearvision": {
       "name": "ClearVision",
       "description": "Clear Vision paints serenity across the canvas of our Discord realm. Original theme by Taki_Shiwa (edited by Sunny), ClearVision v1.2.6. Ported to Valenced by Carlos.",
