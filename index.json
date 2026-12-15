@@ -129,6 +129,29 @@
         }
       }
     },
+    "com.cj-alape.custom-channel-emojis": {
+      "name": "Custom emojis in channels",
+      "description": "Replaces emojis in channel names with images from your active emoji pack. Tested with Haku's emoji pack and fluent 3D emojis",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.custom-channel-emojis@1.0.0.zip",
+          "sha256": "5a67fa2c26bb0ad2a731811f41aa59b2f76ce49b449226df2b3bd2b03a907b23",
+          "size": 1260,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
     "com.cj-alape.glacial-indifference-fonts": {
       "name": "Glacial Indifference",
       "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
