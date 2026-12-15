@@ -1,0 +1,19 @@
+{
+    "format": 1,
+    "id": "com.cj-alape.custom-channel-emojis",
+    "name": "Custom emojis in channels",
+    "description": "Replaces emojis in channel names with images from your active emoji pack. Tested with Haku's emoji pack and fluent 3D emojis",
+    "author": "Carlos",
+    "version": "1.0.0",
+    "dependencies": {
+        "valenced.api": {
+            "version": ">=1 <2"
+        },
+        "discord": {
+            "version": "*"
+        }
+    },
+    "dist": {
+        "script": "index.js"
+    }
+}
