@@ -295,7 +295,7 @@
       "description": "Deep purple and void-black theme for Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -317,6 +317,22 @@
         "1.0.1": {
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.1.zip",
           "sha256": "c5b57db6aadb83caea6d951a2daf6623ba030f306ce752d4301b50e576245ad4",
+          "size": 1059,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.2.zip",
+          "sha256": "1cc99f384320bcdc8280c84fa627d231b89009efe1d76a3cdbdf547a9ab898f7",
           "size": 1059,
           "dependencies": {
             "valenced.api": {
