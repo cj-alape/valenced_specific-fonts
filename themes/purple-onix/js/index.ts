@@ -4,7 +4,7 @@ import type { ThemeColors } from '@valenced/themes-api/types'
 
 const VOID_BLACK = '#000000'
 const ONYX_BASE = '#080228'
-const ONYX_HEADING = '#0a0022'
+const ONYX_HEADING = '#2e0098'
 const ONYX_PROFILE = '#0d001f'
 const ONYX_COMPOSER = '#1c072d'
 const ONYX_SURFACE = '#51398e'
