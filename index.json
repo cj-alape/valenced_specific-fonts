@@ -321,7 +321,7 @@
       "description": "Vice City discord theme ported to Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.2"
+        "latest": "1.0.3"
       },
       "versions": {
         "1.0.1": {
@@ -344,6 +344,22 @@
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.viceCity-theme@1.0.2.zip",
           "sha256": "f6d595c1ed8fe96ddf7fbd7cad8b21f6845e83d179908df207d1bb38f81bceed",
           "size": 689663,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.3": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.viceCity-theme@1.0.3.zip",
+          "sha256": "741e935097e69d9f961e3df9563ad2cfd3641a34aa66de815c210989ed8d25b3",
+          "size": 49330,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
