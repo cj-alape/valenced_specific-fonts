@@ -66,11 +66,11 @@
       }
     },
     "com.cj-alape.ccp-theme": {
-      "name": "Chinese communist party Theme",
-      "description": "+100.000 social credits",
+      "name": "Chinese Communist Party Theme",
+      "description": "+100,000 social credits",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.4"
+        "latest": "1.0.5"
       },
       "versions": {
         "1.0.4": {
@@ -86,6 +86,22 @@
             },
             "valenced.api.themes": {
               "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.5": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.ccp-theme@1.0.5.zip",
+          "sha256": "61f8429c15d4a8a776d55924053a3e2a5d9fa6f2a88f1a64003df0d790193606",
+          "size": 93084,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
             }
           }
         }
