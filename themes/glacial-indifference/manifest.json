@@ -4,7 +4,7 @@
     "name": "Glacial Indifference",
     "description": "Font pack based on Glacial Indifference (https://github.com/marcologous/glacial-indifference)",
     "author": "Carlos",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
