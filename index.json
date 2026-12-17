@@ -43,10 +43,10 @@
     },
     "com.cj-alape.alegreya-fonts": {
       "name": "Alegreya Sans",
-      "description": "Font pack based on Alegreya Sans font (hhttps://github.com/huertatipografica/Alegreya-Sans)",
+      "description": "Font pack based on Alegreya Sans (https://github.com/huertatipografica/Alegreya-Sans)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       "versions": {
         "1.0.0": {
@@ -62,6 +62,22 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.alegreya-fonts@1.0.1.zip",
+          "sha256": "dbd31432d44022ce54e6a74e68503644f661078df520e63f0bb2e9fe9feb7077",
+          "size": 1815592,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -70,7 +86,7 @@
       "description": "+100,000 social credits",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.5"
+        "latest": "1.0.6"
       },
       "versions": {
         "1.0.4": {
@@ -104,15 +120,31 @@
               "version": ">=1 <2"
             }
           }
+        },
+        "1.0.6": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.ccp-theme@1.0.6.zip",
+          "sha256": "fb6e16e4595a988478d043b79582dd46643e90a6d3700fb473d85f19b3b36fe5",
+          "size": 93085,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
     "com.cj-alape.clearvision": {
       "name": "ClearVision",
-      "description": "Clear Vision paints serenity across the canvas of our Discord realm. Original theme by Taki_Shiwa (edited by Sunny), ClearVision v1.2.6. Ported to Valenced by Carlos.",
-      "author": "Taki_Shiwa (original), Sunny (edits), ported by Carlos",
+      "description": "ClearVision v1.2.6 theme ported for Valenced (original by Taki_Shiwa, edited by Sunny)",
+      "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -142,6 +174,22 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.clearvision@1.0.2.zip",
+          "sha256": "8a1ab28e2cd48fc983381cd2e9fdf63892df5648796dd24d4d803a76026fc584",
+          "size": 1120,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -170,10 +218,10 @@
     },
     "com.cj-alape.glacial-indifference-fonts": {
       "name": "Glacial Indifference",
-      "description": "Font pack based off Glacial Indifference font (http://fontesk.com/glacial-indifference-typeface/)",
+      "description": "Font pack based on Glacial Indifference (https://github.com/marcologous/glacial-indifference)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.4"
+        "latest": "1.0.5"
       },
       "versions": {
         "1.0.1": {
@@ -231,15 +279,31 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.5": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.glacial-indifference-fonts@1.0.5.zip",
+          "sha256": "6d054c8d76158d520029e49a849dbfbbf73ffdc5dfde1407750b77a1537395d7",
+          "size": 56246,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
     "com.cj-alape.jetbrains-mono-fonts": {
-      "name": "Jetbrains Mono",
-      "description": "Font pack based off Jetbrains Mono font (https://github.com/jetbrains/jetbrainsmono)",
+      "name": "JetBrains Mono",
+      "description": "Font pack based on JetBrains Mono (https://github.com/JetBrains/JetBrainsMono)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       "versions": {
         "1.0.0": {
@@ -255,15 +319,31 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-fonts@1.0.1.zip",
+          "sha256": "1b414f8a11765d5a98e8bcb5858840a055453ce67cde2937114758abaff04f8a",
+          "size": 1325402,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
     "com.cj-alape.jetbrains-mono-space-fonts": {
-      "name": "JetBrains Mono-(Space)",
-      "description": "JetBrains Mono applied only to monospace text (https://github.com/jetbrains/jetbrainsmono)",
+      "name": "JetBrains Mono (Space)",
+      "description": "JetBrains Mono for monospace text (https://github.com/JetBrains/JetBrainsMono)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       "versions": {
         "1.0.0": {
@@ -279,21 +359,51 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-space-fonts@1.0.1.zip",
+          "sha256": "84535ce89e1f4d78fb0a60eef0b1ce6a314423f78d1a361358fa588a03bef464",
+          "size": 795672,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
     "com.cj-alape.monocraft-fonts": {
       "name": "Monocraft",
-      "description": "Font pack based off Monocraft font (https://github.com/IdreesInc/Monocraft)",
+      "description": "Font pack based on Monocraft (https://github.com/IdreesInc/Monocraft)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       "versions": {
         "1.0.0": {
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.monocraft-fonts@1.0.0.zip",
           "sha256": "7089efe41572a24043c3598317346c92bcfd3460803e9d718e1a437677ee605c",
           "size": 1247439,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        },
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.monocraft-fonts@1.0.1.zip",
+          "sha256": "44dc3a42fd51d3bf92f8f9dc127b216f7e8bbe7a480583de8e2f3c60231fdd2d",
+          "size": 1247438,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -311,7 +421,7 @@
       "description": "Deep purple and void-black theme for Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.3"
+        "latest": "1.0.4"
       },
       "versions": {
         "1.0.0": {
@@ -366,6 +476,22 @@
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.3.zip",
           "sha256": "03eb02031260d1ecbbb407d5018e605e3c22cccf8b83b5b19479807ce792e86c",
           "size": 1058,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.4.zip",
+          "sha256": "34f48203fea757b3945beb01a3aba47f7f317c41266b872bd12a5e88c5dba220",
+          "size": 1035,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
