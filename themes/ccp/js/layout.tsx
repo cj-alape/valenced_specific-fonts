@@ -10,7 +10,7 @@ import { afterJSX } from '@valenced/react/jsx-runtime'
 import * as React from 'react'
 
 export const ProviderId = 'com.cj-alape.ccp-theme'
-/** The Home button and its icon: the moon replaces the icon only there. */
+
 const Names = new Set(['GuildsBarMessages', 'ChatIcon'])
 type Element = React.ReactElement<any>
 type IconState = {
@@ -20,7 +20,7 @@ type IconState = {
 }
 let icons: IconState = { active: false, renderer: null, source: null }
 let NavigationContext: React.Context<boolean> | undefined
-let reportIconError: (error: unknown) => void = () => {}
+let reportIconError: (error: unknown) => void = () => { }
 const listeners = new Set<() => void>()
 const emit = () => {
 	for (const listener of listeners) listener()
@@ -141,7 +141,7 @@ export function startAppearance(report: (error: unknown) => void): () => void {
 	const reportSafely = (error: unknown) => {
 		try {
 			report(error)
-		} catch {}
+		} catch { }
 	}
 	reportIconError = reportSafely
 	NavigationContext ??= React.createContext(false)
@@ -150,7 +150,7 @@ export function startAppearance(report: (error: unknown) => void): () => void {
 		for (const fn of cleanup.splice(0).reverse()) fn()
 		setIcons({ active: false, renderer: null, source: null })
 		hooked.clear()
-		reportIconError = () => {}
+		reportIconError = () => { }
 	}
 	const readSelection = () =>
 		JSON.parse(

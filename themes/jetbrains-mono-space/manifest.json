@@ -4,7 +4,7 @@
     "name": "JetBrains Mono (Space)",
     "description": "JetBrains Mono for monospace text (https://github.com/JetBrains/JetBrainsMono)",
     "author": "Carlos",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"

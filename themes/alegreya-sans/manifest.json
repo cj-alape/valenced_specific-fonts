@@ -4,7 +4,7 @@
     "name": "Alegreya Sans",
     "description": "Font pack based on Alegreya Sans (https://github.com/huertatipografica/Alegreya-Sans)",
     "author": "Carlos",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
