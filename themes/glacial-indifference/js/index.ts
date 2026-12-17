@@ -1,18 +1,13 @@
 /// <reference types="@valenced/themes-api" />
-const F = 'assets/fonts/'
-const REGULAR = F + 'GlacialIndifference-Regular.ttf'
-const BOLD = F + 'GlacialIndifference-Bold.ttf'
 
-// Each family gets an upright and an italic variant, like the original theme.
-const regular = (weight: number) => [
-    { path: REGULAR, weight },
-    { path: REGULAR, weight, italic: true },
+const DIR = 'assets/fonts/'
+const REGULAR = `${DIR}GlacialIndifference-Regular.ttf`
+const BOLD = `${DIR}GlacialIndifference-Bold.ttf`
+
+const pair = (path: string, weight: number) => [
+    { path, weight },
+    { path, weight, italic: true },
 ]
-const bold = (weight: number) => [
-    { path: BOLD, weight },
-    { path: BOLD, weight, italic: true },
-]
-const medium = (weight: number) => regular(weight)
 
 export default plugin({
     preInit({ themes }) {
@@ -21,21 +16,21 @@ export default plugin({
         themes.registerFontPack('specific-fonts', 'glacial-indifference', {
             name: 'Glacial Indifference',
             families: {
-                'ABCGintoNord-ExtraBold': bold(800),
+                'ABCGintoNord-ExtraBold': pair(BOLD, 800),
 
-                'ggsans-Normal': regular(400),
-                'ggsans-Medium': regular(500),
-                'ggsans-Semibold': regular(600),
-                'ggsans-Bold': bold(700),
-                'ggsans-ExtraBold': bold(800),
+                'ggsans-Normal': pair(REGULAR, 400),
+                'ggsans-Medium': pair(REGULAR, 500),
+                'ggsans-Semibold': pair(REGULAR, 600),
+                'ggsans-Bold': pair(BOLD, 700),
+                'ggsans-ExtraBold': pair(BOLD, 800),
 
-                'NotoSans-Normal': regular(400),
-                'NotoSans-Medium': regular(500),
-                'NotoSans-Semibold': medium(600),
-                'NotoSans-Bold': regular(700),
-                'NotoSans-ExtraBold': regular(800),
+                'NotoSans-Normal': pair(REGULAR, 400),
+                'NotoSans-Medium': pair(REGULAR, 500),
+                'NotoSans-Semibold': pair(REGULAR, 600),
+                'NotoSans-Bold': pair(BOLD, 700),
+                'NotoSans-ExtraBold': pair(BOLD, 800),
 
-                'SourceCodePro': medium(600),
+                SourceCodePro: pair(REGULAR, 600),
             },
         })
     },

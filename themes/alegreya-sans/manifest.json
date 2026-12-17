@@ -2,7 +2,7 @@
     "format": 1,
     "id": "com.cj-alape.alegreya-fonts",
     "name": "Alegreya Sans",
-    "description": "Font pack based on Alegreya Sans font (hhttps://github.com/huertatipografica/Alegreya-Sans)",
+    "description": "Font pack based on Alegreya Sans (https://github.com/huertatipografica/Alegreya-Sans)",
     "author": "Carlos",
     "version": "1.0.0",
     "dependencies": {
@@ -12,7 +12,9 @@
         "discord": {
             "version": "*"
         },
-        "valenced.api.themes": {}
+        "valenced.api.themes": {
+            "version": ">=1 <2"
+        }
     },
     "dist": {
         "script": "index.js"

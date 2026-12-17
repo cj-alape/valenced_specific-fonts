@@ -1,20 +1,19 @@
 /// <reference types="@valenced/themes-api" />
 
-const F = 'assets/fonts/'
+const weights = (file: string, weight: number) => {
+    const base = `assets/fonts/Monocraft${file}`
+    const italic = `assets/fonts/Monocraft${file || '-Regular'}-Italic.ttf`
+    return [
+        { path: `${base}.ttf`, weight },
+        { path: italic, weight, italic: true },
+    ]
+}
 
-const REGULAR = F + 'Monocraft.ttf'
-const REGULAR_ITALIC = F + 'Monocraft-Italic.ttf'
-const SEMIBOLD = F + 'Monocraft-SemiBold.ttf'
-const SEMIBOLD_ITALIC = F + 'Monocraft-SemiBold-Italic.ttf'
-const BOLD = F + 'Monocraft-Bold.ttf'
-const BOLD_ITALIC = F + 'Monocraft-Bold-Italic.ttf'
-const BLACK = F + 'Monocraft-Black.ttf'
-const BLACK_ITALIC = F + 'Monocraft-Black-Italic.ttf'
-
-const variant = (upright: string, italic: string, weight: number) => [
-    { path: upright, weight },
-    { path: italic, weight, italic: true },
-]
+const r = weights('', 400)
+const m = weights('', 500)
+const sb = weights('-SemiBold', 600)
+const b = weights('-Bold', 700)
+const blk = weights('-Black', 800)
 
 export default plugin({
     preInit({ themes }) {
@@ -23,25 +22,23 @@ export default plugin({
         themes.registerFontPack('specific-fonts', 'monocraft', {
             name: 'Monocraft',
             families: {
-                'ABCGintoNord-ExtraBold': variant(BLACK, BLACK_ITALIC, 800),
+                'ABCGintoNord-ExtraBold': blk,
 
-                'ggsans-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                // Monocraft has no Medium weight: Regular is the closest match
-                'ggsans-Medium': variant(REGULAR, REGULAR_ITALIC, 500),
-                'ggsans-Semibold': variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
-                'ggsans-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                'ggsans-ExtraBold': variant(BLACK, BLACK_ITALIC, 800),
+                'ggsans-Normal': r,
+                'ggsans-Medium': m,
+                'ggsans-Semibold': sb,
+                'ggsans-Bold': b,
+                'ggsans-ExtraBold': blk,
 
-                'NotoSans-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                'NotoSans-Medium': variant(REGULAR, REGULAR_ITALIC, 500),
-                'NotoSans-Semibold': variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
-                'NotoSans-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                'NotoSans-ExtraBold': variant(BLACK, BLACK_ITALIC, 800),
+                'NotoSans-Normal': r,
+                'NotoSans-Medium': m,
+                'NotoSans-Semibold': sb,
+                'NotoSans-Bold': b,
+                'NotoSans-ExtraBold': blk,
 
-                // Monospace families: code blocks also use Monocraft
-                'ggmono-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                'ggmono-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                SourceCodePro: variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
+                'ggmono-Normal': r,
+                'ggmono-Bold': b,
+                SourceCodePro: sb,
             },
         })
     },

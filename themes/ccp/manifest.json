@@ -1,10 +1,10 @@
 {
     "format": 1,
     "id": "com.cj-alape.ccp-theme",
-    "name": "Chinese communist party Theme",
-    "description": "+100.000 social credits",
+    "name": "Chinese Communist Party Theme",
+    "description": "+100,000 social credits",
     "author": "Carlos",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
@@ -13,7 +13,7 @@
             "version": "*"
         },
         "valenced.api.themes": {
-            "version": ">=1.0.1 <2"
+            "version": ">=1 <2"
         }
     },
     "dist": {

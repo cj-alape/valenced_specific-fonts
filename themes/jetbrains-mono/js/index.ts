@@ -1,22 +1,19 @@
 /// <reference types="@valenced/themes-api" />
 
-const F = 'assets/fonts/'
+const weight = (name: string, w: number) => {
+    const base = `assets/fonts/JetBrainsMono-${name}`
+    const italic = name === 'Regular' ? 'assets/fonts/JetBrainsMono-Italic.ttf' : `${base}Italic.ttf`
+    return [
+        { path: `${base}.ttf`, weight: w },
+        { path: italic, weight: w, italic: true },
+    ]
+}
 
-const REGULAR = F + 'JetBrainsMono-Regular.ttf'
-const REGULAR_ITALIC = F + 'JetBrainsMono-Italic.ttf'
-const MEDIUM = F + 'JetBrainsMono-Medium.ttf'
-const MEDIUM_ITALIC = F + 'JetBrainsMono-MediumItalic.ttf'
-const SEMIBOLD = F + 'JetBrainsMono-SemiBold.ttf'
-const SEMIBOLD_ITALIC = F + 'JetBrainsMono-SemiBoldItalic.ttf'
-const BOLD = F + 'JetBrainsMono-Bold.ttf'
-const BOLD_ITALIC = F + 'JetBrainsMono-BoldItalic.ttf'
-const EXTRABOLD = F + 'JetBrainsMono-ExtraBold.ttf'
-const EXTRABOLD_ITALIC = F + 'JetBrainsMono-ExtraBoldItalic.ttf'
-
-const variant = (upright: string, italic: string, weight: number) => [
-    { path: upright, weight },
-    { path: italic, weight, italic: true },
-]
+const r = weight('Regular', 400)
+const m = weight('Medium', 500)
+const sb = weight('SemiBold', 600)
+const b = weight('Bold', 700)
+const eb = weight('ExtraBold', 800)
 
 export default plugin({
     preInit({ themes }) {
@@ -25,24 +22,23 @@ export default plugin({
         themes.registerFontPack('specific-fonts', 'jetbrains-mono', {
             name: 'JetBrains Mono',
             families: {
-                'ABCGintoNord-ExtraBold': variant(EXTRABOLD, EXTRABOLD_ITALIC, 800),
+                'ABCGintoNord-ExtraBold': eb,
 
-                'ggsans-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                'ggsans-Medium': variant(MEDIUM, MEDIUM_ITALIC, 500),
-                'ggsans-Semibold': variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
-                'ggsans-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                'ggsans-ExtraBold': variant(EXTRABOLD, EXTRABOLD_ITALIC, 800),
+                'ggsans-Normal': r,
+                'ggsans-Medium': m,
+                'ggsans-Semibold': sb,
+                'ggsans-Bold': b,
+                'ggsans-ExtraBold': eb,
 
-                'NotoSans-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                'NotoSans-Medium': variant(MEDIUM, MEDIUM_ITALIC, 500),
-                'NotoSans-Semibold': variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
-                'NotoSans-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                'NotoSans-ExtraBold': variant(EXTRABOLD, EXTRABOLD_ITALIC, 800),
+                'NotoSans-Normal': r,
+                'NotoSans-Medium': m,
+                'NotoSans-Semibold': sb,
+                'NotoSans-Bold': b,
+                'NotoSans-ExtraBold': eb,
 
-                // Monospace families: added so code blocks also use JetBrains Mono
-                'ggmono-Normal': variant(REGULAR, REGULAR_ITALIC, 400),
-                'ggmono-Bold': variant(BOLD, BOLD_ITALIC, 700),
-                SourceCodePro: variant(SEMIBOLD, SEMIBOLD_ITALIC, 600),
+                'ggmono-Normal': r,
+                'ggmono-Bold': b,
+                SourceCodePro: sb,
             },
         })
     },

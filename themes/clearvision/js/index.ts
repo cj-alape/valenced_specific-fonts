@@ -1,6 +1,3 @@
-//Made with the Valenced theme studio
-
-
 /// <reference types="@valenced/themes-api" />
 
 import type { ThemeColors } from '@valenced/themes-api/types'
@@ -46,13 +43,11 @@ const colors: ThemeColors = {
 
 export default plugin({
     preInit({ themes }) {
-        themes.registerGroup('clearVision', {
-            name: 'Clear Vision',
-        })
+        themes.registerGroup('clearVision', { name: 'ClearVision' })
 
-        themes.registerTheme('clearVison', 'clearVision', {
-            name: 'Clear Vision',
-            description: 'Clear Vision paints serenity across the canvas of our Discord realm.',
+        themes.registerTheme('clearVision', 'clearVision', {
+            name: 'ClearVision',
+            description: 'ClearVision v1.2.6 theme for Valenced',
             getColors: () => colors,
             background: {
                 path: 'https://raw.githubusercontent.com/jamlotrasoiaf/ThemesCorrected/refs/heads/main/ClearVision/Vendetta/dark.jpg',

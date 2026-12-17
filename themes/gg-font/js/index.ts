@@ -1,7 +1,9 @@
+/// <reference types="@valenced/themes-api" />
+
 const F = 'assets/fonts/'
-const BOLD = F + 'Meloso-Bold.ttf'
-const BOLD_ITALIC = F + 'Meloso-BoldItalic.ttf'
-const MEDIUM = F + 'Meloso-Medium.ttf'
+const BOLD = F + 'Roboto-Bold.ttf'
+const BOLD_ITALIC = F + 'Roboto-BoldItalic.ttf'
+const MEDIUM = F + 'Roboto-Medium.ttf'
 const REGULAR = F + 'Roboto-Regular.ttf'
 
 // Each family gets an upright and an italic variant, like the original theme.
