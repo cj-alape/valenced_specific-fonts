@@ -4,11 +4,11 @@
   "description": "Just a repo for very specific fonts and themes",
   "plugins": {
     "com.cj-alape.aetheris-fonts": {
-      "name": "Aetheris Fonts",
-      "description": "Font pack ported from the Aetheris theme (gg-sans & noto-sans).",
-      "author": "Carlos (original theme by AsterionVT <@183251375193456641>)",
+      "name": "Secretv2 Fonts",
+      "description": "Font pack based on Roboto (https://fonts.google.com/specimen/Roboto) and an unknown-origin font (Roboto-Regular.ttf / Secretv2)",
+      "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -38,6 +38,22 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.aetheris-fonts@1.0.2.zip",
+          "sha256": "2b3a1295a12842a4775ba73fe02e7a5fcc1f03293dd084de954cc81d41247c93",
+          "size": 1453114,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -46,7 +62,7 @@
       "description": "Font pack based on Alegreya Sans (https://github.com/huertatipografica/Alegreya-Sans)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -78,6 +94,22 @@
               "version": ">=1 <2"
             }
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.alegreya-fonts@1.0.2.zip",
+          "sha256": "7b9e5f2ff011a3a1492ced60cf9e65b20500ec1096abf3be24bca35d835c2126",
+          "size": 1815592,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -86,7 +118,7 @@
       "description": "+100,000 social credits",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.6"
+        "latest": "1.0.7"
       },
       "versions": {
         "1.0.4": {
@@ -125,6 +157,22 @@
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.ccp-theme@1.0.6.zip",
           "sha256": "fb6e16e4595a988478d043b79582dd46643e90a6d3700fb473d85f19b3b36fe5",
           "size": 93085,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
+        },
+        "1.0.7": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.ccp-theme@1.0.7.zip",
+          "sha256": "29561a6a6ccf02136ee18e6bb7164f5548043cef1145489b7baf955b68fda7a7",
+          "size": 93084,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -221,7 +269,7 @@
       "description": "Font pack based on Glacial Indifference (https://github.com/marcologous/glacial-indifference)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.5"
+        "latest": "1.0.6"
       },
       "versions": {
         "1.0.1": {
@@ -295,6 +343,22 @@
               "version": ">=1 <2"
             }
           }
+        },
+        "1.0.6": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.glacial-indifference-fonts@1.0.6.zip",
+          "sha256": "03a57d25f3b6eeaf58b64bf3561d19b15a4542485eb802feda8db1105c845359",
+          "size": 56247,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -303,7 +367,7 @@
       "description": "Font pack based on JetBrains Mono (https://github.com/JetBrains/JetBrainsMono)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -335,6 +399,22 @@
               "version": ">=1 <2"
             }
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-fonts@1.0.2.zip",
+          "sha256": "ecc83689ae6cd2197b5b02dc435a03a056a311a05345dfe6b3e49bc4c3207421",
+          "size": 1325402,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -343,7 +423,7 @@
       "description": "JetBrains Mono for monospace text (https://github.com/JetBrains/JetBrainsMono)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -375,6 +455,22 @@
               "version": ">=1 <2"
             }
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.jetbrains-mono-space-fonts@1.0.2.zip",
+          "sha256": "8b54f3cb4d600b6ca34fa48bc37a646dc583604a86958555b695ec4e95f0fc10",
+          "size": 795672,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
         }
       }
     },
@@ -383,7 +479,7 @@
       "description": "Font pack based on Monocraft (https://github.com/IdreesInc/Monocraft)",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -413,6 +509,20 @@
             },
             "valenced.api.themes": {}
           }
+        },
+        "1.0.2": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.monocraft-fonts@1.0.2.zip",
+          "sha256": "47d15219215e8c3aa8826ef0cdf7994c72c3c6ce9bbdbe923d4e20e7068614ea",
+          "size": 1247439,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
         }
       }
     },
@@ -421,7 +531,7 @@
       "description": "Deep purple and void-black theme for Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.4"
+        "latest": "1.0.5"
       },
       "versions": {
         "1.0.0": {
@@ -503,15 +613,31 @@
               "version": ">=1.0.1 <2"
             }
           }
+        },
+        "1.0.5": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.5.zip",
+          "sha256": "3f6cf2c165f03dd51a85ec10d1ee5c6db1c6827562641375617b3c2f233e99b5",
+          "size": 1035,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
         }
       }
     },
     "com.cj-alape.viceCity-theme": {
-      "name": "Vice City Theme (Beta)",
-      "description": "Vice City discord theme ported to Valenced",
+      "name": "Vice City theme (Beta)",
+      "description": "Vice City theme for Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.3"
+        "latest": "1.0.4"
       },
       "versions": {
         "1.0.1": {
@@ -559,6 +685,22 @@
             },
             "valenced.api.themes": {
               "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.4": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.viceCity-theme@1.0.4.zip",
+          "sha256": "c6c65774d0209e350c9b1520f6282876937336e46f782bc58fb63d31d7c8deb9",
+          "size": 49314,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
             }
           }
         }
