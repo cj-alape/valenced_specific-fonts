@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "name": "Specific Fonts",
-  "description": "Just a very specific font theme",
+  "name": "Specific Fonts and Themes",
+  "description": "Just a repo for very specific fonts and themes",
   "plugins": {
     "com.cj-alape.aetheris-fonts": {
       "name": "Aetheris Fonts",
@@ -295,7 +295,7 @@
       "description": "Deep purple and void-black theme for Valenced",
       "author": "Carlos",
       "channels": {
-        "latest": "1.0.2"
+        "latest": "1.0.3"
       },
       "versions": {
         "1.0.0": {
@@ -334,6 +334,22 @@
           "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.2.zip",
           "sha256": "1cc99f384320bcdc8280c84fa627d231b89009efe1d76a3cdbdf547a9ab898f7",
           "size": 1059,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        },
+        "1.0.3": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.purple-onyx@1.0.3.zip",
+          "sha256": "03eb02031260d1ecbbb407d5018e605e3c22cccf8b83b5b19479807ce792e86c",
+          "size": 1058,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
