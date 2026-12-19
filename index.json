@@ -632,6 +632,32 @@
         }
       }
     },
+    "com.cj-alape.vcr-osd-mono-fonts": {
+      "name": "VCR OSD Mono",
+      "description": "Font pack based on VCR OSD Mono (https://www.dafont.com/vcr-osd-mono.font)",
+      "author": "Carlos",
+      "channels": {
+        "latest": "1.0.1"
+      },
+      "versions": {
+        "1.0.1": {
+          "url": "https://cj-alape.github.io/valenced_specific-fonts/pool/com.cj-alape.vcr-osd-mono-fonts@1.0.1.zip",
+          "sha256": "ff69badf218a922ad2f998fc960b1f4e8c450295a34ad42c1887d345a10584d3",
+          "size": 26779,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1 <2"
+            }
+          }
+        }
+      }
+    },
     "com.cj-alape.viceCity-theme": {
       "name": "Vice City theme (Beta)",
       "description": "Vice City theme for Valenced",
