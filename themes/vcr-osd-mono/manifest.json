@@ -1,10 +1,10 @@
 {
     "format": 1,
-    "id": "com.cj-alape.jetbrains-mono-fonts",
-    "name": "JetBrains Mono",
-    "description": "Font pack based on JetBrains Mono (https://github.com/JetBrains/JetBrainsMono)",
+    "id": "com.cj-alape.vcr-osd-mono-fonts",
+    "name": "VCR OSD Mono",
+    "description": "Font pack based on VCR OSD Mono (https://www.dafont.com/vcr-osd-mono.font)",
     "author": "Carlos",
-    "version": "1.0.2",
+    "version": "1.0.1",
     "dependencies": {
         "valenced.api": {
             "version": ">=1 <2"
