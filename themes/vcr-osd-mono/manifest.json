@@ -1,0 +1,22 @@
+{
+    "format": 1,
+    "id": "com.cj-alape.jetbrains-mono-fonts",
+    "name": "JetBrains Mono",
+    "description": "Font pack based on JetBrains Mono (https://github.com/JetBrains/JetBrainsMono)",
+    "author": "Carlos",
+    "version": "1.0.2",
+    "dependencies": {
+        "valenced.api": {
+            "version": ">=1 <2"
+        },
+        "discord": {
+            "version": "*"
+        },
+        "valenced.api.themes": {
+            "version": ">=1 <2"
+        }
+    },
+    "dist": {
+        "script": "index.js"
+    }
+}
